@@ -9,7 +9,7 @@ function main(): void {
     const gestor = new GestorTareas(new RepositorioArchivo(path.join(raiz, "tasks.json")));
     ejecutarMenu(gestor, path.join(raiz, "logica", "hechos.pl"));
   } catch (error) {
-    console.error("No se inició el programa: " + (error instanceof Error ? error.message : String(error)));
+    console.error("No se inicio el programa: " + (error instanceof Error ? error.message : String(error)));
     console.error("Revise tasks.json. El archivo no fue reemplazado.");
     process.exitCode = 1;
   }

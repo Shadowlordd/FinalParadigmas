@@ -1,8 +1,10 @@
-% Programación lógica real en Prolog: hechos + reglas + consultas.
-% Los hechos son la instantánea exportada por la opción 13 del menú.
+% Programación logica real en Prolog: hechos + reglas + consultas.
+
+% Los hechos son la instantanea exportada por la opción 13 del menu.
 :- ensure_loaded('hechos.pl').
 
-% Un predicado, una idea. La selección restrictiva precede a la comparación.
+% Un predicado, una idea. La seleccion restrictiva precede a la comparacion.
+
 prioridad_alta(Id) :- tarea(Id, _, _, alta, _).
 terminada(Id) :- tarea(Id, _, terminada, _, _).
 vencida(Id) :-

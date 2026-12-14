@@ -13,7 +13,7 @@ export function generarHechos(tareas: readonly Tarea[], hoy: Date): string {
     ...(t.vencimiento ? [`vencimiento(${t.id}, ${claveDia(t.vencimiento)}).`] : []),
     ...t.etiquetas.map(e => `etiqueta(${t.id}, ${atomo(e)}).`)
   ]);
-  return "% Instantánea: volver a exportar después de cambiar tareas o de cambiar el día.\n" +
+  return "% Instantanea: volver a exportar despues de cambiar tareas o de cambiar el dia.\n" +
     ":- discontiguous tarea/5, vencimiento/2, etiqueta/2.\n" +
     ":- dynamic tarea/5, vencimiento/2, etiqueta/2.\n" +
     `hoy(${claveDia(hoy)}).\n` + hechos.join("\n") + "\n";

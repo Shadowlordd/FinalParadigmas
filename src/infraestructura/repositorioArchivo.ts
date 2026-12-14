@@ -39,7 +39,7 @@ export class RepositorioArchivo implements RepositorioTareas {
     const tareas = contenido.tareas.map(decodificarTarea);
     if (new Set(tareas.map(t => t.id)).size !== tareas.length) throw new Error("IDs duplicados en JSON.");
     const ultimoId = contenido.ultimoId;
-    if (!Number.isSafeInteger(ultimoId) || (ultimoId as number) < 0) throw new Error("Último ID inválido.");
+    if (!Number.isSafeInteger(ultimoId) || (ultimoId as number) < 0) throw new Error("Ultimo ID inválido.");
     return { tareas, ultimoId: Math.max(ultimoId as number, 0, ...tareas.map(t => t.id)) };
   }
   public guardar(datos: DatosPersistidos): void {
@@ -50,7 +50,7 @@ export class RepositorioArchivo implements RepositorioTareas {
       fs.renameSync(temporal, this.archivo);
     } catch (error) {
       if (fs.existsSync(temporal)) fs.unlinkSync(temporal);
-      throw new Error("No se pudo guardar el archivo. No se confirmó el cambio: " + String(error));
+      throw new Error("No se pudo guardar el archivo. No se confirmo el cambio: " + String(error));
     }
   }
 }

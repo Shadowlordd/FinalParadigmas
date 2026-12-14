@@ -1,5 +1,7 @@
 /**
- * Operaciones del núcleo funcional: reciben tareas y devuelven tareas nuevas.
+ * bacicamente agrega, actialuza, elimina y busca tareas en un listado ; calcula el proximo ID
+ * 
+ * Las Operaciones del núcleo funcional: reciben tareas y devuelven tareas nuevas.
  * No imprimen, no leen teclado y no guardan archivos.
  */
 

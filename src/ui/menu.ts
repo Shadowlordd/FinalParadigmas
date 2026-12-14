@@ -14,8 +14,8 @@ import { exportarHechos } from "../infraestructura/exportadorProlog";
 export function ejecutarMenu(gestor: GestorTareas, archivoHechos: string): void {
   let opcion: number;
   do {
-    console.log("\n=== Gestor de tareas ===\n1: Todas\n2: Por estado\n3: Detalles\n4: Buscar\n5: Agregar\n6: Editar\n7: Eliminar\n8: Ordenar\n9: Estadísticas\n10: Prioridad alta\n11: Relacionadas\n12: Vencidas\n13: Exportar hechos para Prolog\n14: Urgentes\n0: Salir");
-    opcion = entero("Opción: ", 0, 14);
+    console.log("\n=== Gestor de tareas ===\n1: Todas\n2: Por estado\n3: Detalles\n4: Buscar\n5: Agregar\n6: Editar\n7: Eliminar\n8: Ordenar\n9: Estadisticas\n10: Prioridad alta\n11: Relacionadas\n12: Vencidas\n13: Exportar hechos para Prolog\n14: Urgentes\n0: Salir");
+    opcion = entero("Opcion: ", 0, 14);
     try {
       switch (opcion) {
         case 1:
@@ -34,7 +34,7 @@ export function ejecutarMenu(gestor: GestorTareas, archivoHechos: string): void 
           mostrarListado(gestor.consultar(coincideTexto(obligatorio("Texto a buscar: "))), "Resultados");
           break;
         case 5: {
-          const descripcion = obligatorio("Descripción: ");
+          const descripcion = obligatorio("Descripcion: ");
           const dificultad = elegir("Dificultad: ", DIFICULTADES);
           const prioridad = elegir("Prioridad: ", PRIORIDADES);
           const vencimiento = pedirFecha();

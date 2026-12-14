@@ -8,7 +8,7 @@ import { consultar } from "../dominio/reglas";
 import { DatosPersistidos, RepositorioTareas } from "./repositorioTareas";
 
 /** Coordina los casos de uso. No lee teclado ni muestra mensajes.
- * El repositorio se inyecta: archivo en producción, memoria en pruebas.
+
  * Sus operaciones escriben antes de actualizar el estado; propagan errores.
  */
 export class GestorTareas {
@@ -28,7 +28,7 @@ export class GestorTareas {
   public buscar(id: number): Tarea | undefined { return buscarPorId(this.listar(), id); }
   public agregar(datos: DatosNuevaTarea, ahora: Date): Tarea {
     const errores = validarDatos(datos);
-    if (!Number.isFinite(ahora.getTime())) errores.push("Fecha de creación inválida.");
+    if (!Number.isFinite(ahora.getTime())) errores.push("Fecha de creacion invalida.");
     if (errores.length) throw new Error(errores.join(" "));
     const id = proximoId(this.datos.tareas, this.datos.ultimoId);
     const nueva = crearTarea(id, datos, new Date(ahora));

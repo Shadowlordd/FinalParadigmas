@@ -1,4 +1,4 @@
-% Datos iniciales de demostración, reemplazables desde la opción 13.
+% Datos iniciales de demostracion, reemplazables desde la opcion 13.
 :- discontiguous tarea/5, vencimiento/2, etiqueta/2.
 :- dynamic tarea/5, vencimiento/2, etiqueta/2.
 hoy(20261211).

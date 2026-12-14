@@ -1,4 +1,7 @@
 /**
+ * define la estructura de una tarea, los estados, las dificultades y las prioridades
+ * tambien construye tareas nuevas
+ * 
  * Modelo del dominio: una tarea y los valores que puede tomar.
  * No conoce la consola, el archivo ni el menú.
  */
