@@ -1,0 +1,27 @@
+
+> gestor-tareas-paradigmas@2.0.0 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> gestor-tareas-paradigmas@2.0.0 build
+> tsc
+
+TAP version 13
+# Subtest: [carpeta del proyecto]/tests/menu.test.cjs
+ok 1 - [carpeta del proyecto]/tests/menu.test.cjs
+  ---
+  duration_ms: 160.118859
+  ...
+# Subtest: [carpeta del proyecto]/tests/programa.test.cjs
+ok 2 - [carpeta del proyecto]/tests/programa.test.cjs
+  ---
+  duration_ms: 310.637228
+  ...
+1..2
+# tests 2
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 320.540928

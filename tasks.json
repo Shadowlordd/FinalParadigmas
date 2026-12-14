@@ -1,0 +1,38 @@
+{
+  "ultimoId": 3,
+  "tareas": [
+    {
+      "id": 1,
+      "descripcion": "Preparar defensa",
+      "estado": "pendiente",
+      "prioridad": "alta",
+      "dificultad": "alta",
+      "etiquetas": [
+        "estudio"
+      ],
+      "creacion": "2026-12-01T12:00:00.000Z",
+      "vencimiento": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "descripcion": "Revisar presentación",
+      "estado": "en curso",
+      "prioridad": "media",
+      "dificultad": "media",
+      "etiquetas": [
+        "estudio"
+      ],
+      "creacion": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "descripcion": "Entregar ejercicio",
+      "estado": "terminada",
+      "prioridad": "alta",
+      "dificultad": "baja",
+      "etiquetas": [],
+      "creacion": "2026-12-01T12:00:00.000Z",
+      "vencimiento": "2026-12-01T12:00:00.000Z"
+    }
+  ]
+}

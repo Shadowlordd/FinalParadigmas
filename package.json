@@ -1,0 +1,25 @@
+{
+  "name": "gestor-tareas-paradigmas",
+  "version": "2.0.0",
+  "description": "Gestor de tareas del final de Paradigmas de Programacion (UNViMe)",
+  "type": "commonjs",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/main.js",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "test:logica": "swipl -q -s logica/pruebas.pl -g run_tests -t halt",
+    "audit:funciones": "node scripts/auditarFunciones.cjs"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/readline-sync": "^1.4.8",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

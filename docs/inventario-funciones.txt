@@ -1,0 +1,112 @@
+NO PURA | aplicacion/gestorTareas.ts:16 | constructor
+NO PURA | aplicacion/gestorTareas.ts:19 | confirmar
+NO PURA | aplicacion/gestorTareas.ts:24 | listar
+PURA | aplicacion/gestorTareas.ts:25 | callback/flecha
+NO PURA | aplicacion/gestorTareas.ts:28 | buscar
+NO PURA | aplicacion/gestorTareas.ts:29 | agregar
+NO PURA | aplicacion/gestorTareas.ts:39 | editar
+PURA | aplicacion/gestorTareas.ts:44 | callback/flecha
+NO PURA | aplicacion/gestorTareas.ts:50 | eliminar
+NO PURA | aplicacion/gestorTareas.ts:54 | consultar
+NO PURA | aplicacion/gestorTareas.ts:55 | ordenar
+NO PURA | aplicacion/gestorTareas.ts:56 | estadisticas
+PURA | dominio/composicion.ts:2 | pipe
+PURA | dominio/composicion.ts:3 | callback/flecha
+PURA | dominio/consultas.ts:9 | callback/flecha
+PURA | dominio/consultas.ts:13 | consultarUrgentes
+PURA | dominio/consultas.ts:15 | callback/flecha
+PURA | dominio/consultas.ts:16 | callback/flecha
+PURA | dominio/estadisticas.ts:10 | porcentaje
+PURA | dominio/estadisticas.ts:14 | estadisticas
+PURA | dominio/estadisticas.ts:16 | callback/flecha
+PURA | dominio/estadisticas.ts:17 | callback/flecha
+PURA | dominio/estadisticas.ts:18 | callback/flecha
+PURA | dominio/fechas.ts:6 | inicioDelDia
+PURA | dominio/fechas.ts:14 | parsearFecha
+PURA | dominio/fechas.ts:34 | formatearFecha
+PURA | dominio/operacionesTareas.ts:19 | agregarAlListado
+PURA | dominio/operacionesTareas.ts:27 | actualizarEnListado
+PURA | dominio/operacionesTareas.ts:32 | callback/flecha
+PURA | dominio/operacionesTareas.ts:38 | eliminarDelListado
+PURA | dominio/operacionesTareas.ts:42 | callback/flecha
+PURA | dominio/operacionesTareas.ts:46 | buscarPorId
+PURA | dominio/operacionesTareas.ts:50 | callback/flecha
+PURA | dominio/operacionesTareas.ts:57 | proximoId
+PURA | dominio/operacionesTareas.ts:61 | callback/flecha
+PURA | dominio/ordenamiento.ts:30 | callback/flecha
+PURA | dominio/ordenamiento.ts:31 | callback/flecha
+PURA | dominio/ordenamiento.ts:32 | callback/flecha
+PURA | dominio/ordenamiento.ts:35 | callback/flecha
+PURA | dominio/ordenamiento.ts:40 | ordenarPor
+PURA | dominio/predicados.ts:13 | callback/flecha
+PURA | dominio/predicados.ts:14 | callback/flecha
+PURA | dominio/predicados.ts:19 | callback/flecha
+PURA | dominio/predicados.ts:20 | callback/flecha
+PURA | dominio/predicados.ts:25 | callback/flecha
+PURA | dominio/predicados.ts:26 | callback/flecha
+PURA | dominio/predicados.ts:37 | callback/flecha
+PURA | dominio/predicados.ts:38 | callback/flecha
+PURA | dominio/predicados.ts:50 | callback/flecha
+PURA | dominio/predicados.ts:51 | callback/flecha
+PURA | dominio/predicados.ts:56 | callback/flecha
+PURA | dominio/predicados.ts:57 | callback/flecha
+PURA | dominio/predicados.ts:59 | callback/flecha
+PURA | dominio/predicados.ts:63 | callback/flecha
+PURA | dominio/predicados.ts:64 | callback/flecha
+PURA | dominio/predicados.ts:71 | callback/flecha
+PURA | dominio/predicados.ts:72 | callback/flecha
+PURA | dominio/reglas.ts:11 | callback/flecha
+PURA | dominio/reglas.ts:12 | callback/flecha
+PURA | dominio/reglas.ts:13 | callback/flecha
+PURA | dominio/reglas.ts:17 | callback/flecha
+PURA | dominio/reglas.ts:18 | callback/flecha
+PURA | dominio/reglas.ts:19 | callback/flecha
+PURA | dominio/reglas.ts:23 | callback/flecha
+PURA | dominio/reglas.ts:24 | callback/flecha
+PURA | dominio/reglas.ts:28 | callback/flecha
+PURA | dominio/tarea.ts:36 | crearTarea
+PURA | dominio/tarea.ts:42 | callback/flecha
+PURA | dominio/tarea.ts:43 | callback/flecha
+PURA | dominio/validacion.ts:5 | validarDatos
+PURA | dominio/validacion.ts:13 | validarCambios
+PURA | infraestructura/exportadorProlog.ts:5 | atomo
+PURA | infraestructura/exportadorProlog.ts:8 | claveDia
+PURA | infraestructura/exportadorProlog.ts:10 | generarHechos
+PURA | infraestructura/exportadorProlog.ts:11 | callback/flecha
+PURA | infraestructura/exportadorProlog.ts:14 | callback/flecha
+NO PURA | infraestructura/exportadorProlog.ts:22 | exportarHechos
+PURA | infraestructura/repositorioArchivo.ts:6 | objeto
+PURA | infraestructura/repositorioArchivo.ts:10 | fecha
+PURA | infraestructura/repositorioArchivo.ts:17 | decodificarTarea
+PURA | infraestructura/repositorioArchivo.ts:24 | callback/flecha
+PURA | infraestructura/repositorioArchivo.ts:27 | callback/flecha
+NO PURA | infraestructura/repositorioArchivo.ts:32 | constructor
+NO PURA | infraestructura/repositorioArchivo.ts:33 | cargar
+PURA | infraestructura/repositorioArchivo.ts:40 | callback/flecha
+PURA | infraestructura/repositorioArchivo.ts:43 | callback/flecha
+NO PURA | infraestructura/repositorioArchivo.ts:45 | guardar
+NO PURA | infraestructura/repositorioMemoria.ts:6 | cargar
+PURA | infraestructura/repositorioMemoria.ts:7 | callback/flecha
+NO PURA | infraestructura/repositorioMemoria.ts:9 | guardar
+PURA | infraestructura/repositorioMemoria.ts:10 | callback/flecha
+NO PURA | main.ts:6 | main
+NO PURA | ui/entrada.ts:4 | texto
+NO PURA | ui/entrada.ts:5 | obligatorio
+NO PURA | ui/entrada.ts:12 | entero
+NO PURA | ui/entrada.ts:20 | elegir
+NO PURA | ui/entrada.ts:21 | callback/flecha
+NO PURA | ui/entrada.ts:24 | pedirFecha
+NO PURA | ui/entrada.ts:33 | pedirEtiquetas
+PURA | ui/entrada.ts:34 | callback/flecha
+NO PURA | ui/menu.ts:14 | ejecutarMenu
+NO PURA | ui/menu.ts:88 | editarDesdeConsola
+PURA | ui/vistaTareas.ts:5 | formatTask
+PURA | ui/vistaTareas.ts:8 | formatDetalles
+NO PURA | ui/vistaTareas.ts:12 | mostrarListado
+NO PURA | ui/vistaTareas.ts:15 | callback/flecha
+NO PURA | ui/vistaTareas.ts:17 | mostrarEstadisticas
+NO PURA | ui/vistaTareas.ts:20 | callback/flecha
+NO PURA | ui/vistaTareas.ts:22 | callback/flecha
+
+78/109 implementaciones puras: 71.6%.
+Incluye callbacks. No es una prueba automática de pureza ni un acuerdo sobre cómo contará el docente.
